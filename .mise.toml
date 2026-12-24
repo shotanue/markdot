@@ -1,5 +1,5 @@
 [tools]
-rust = "1.100.1"
+rust = "1.101.0"
 
 [tasks.install]
 run = "cargo install --path . --root ~/.local --force"
